@@ -1,12 +1,83 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T21:06:18.666Z",
+  "generated_at": "2026-12-17T01:47:36.902Z",
   "generated_by": "Velvet Feed Sync/1.2.3-public",
   "canonical_baseline": "Velvet v0.9.6 + Exposure Compatibility 2026-09-19",
   "items": [
     {
-      "id": "xrank:TGAV1:1835673979685867521",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1835673979685867521/pu/img/G4HATU7cL2nLtjQV.jpg:small",
+      "id": "xrank:TGAV1:1643544529965047808",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1643544529965047808/pu/img/a94GiDZ5upLBCjUj.jpg:small",
+      "thumb_url": null,
+      "title": "",
+      "source": "TGAV1",
+      "source_label": "TGAV1",
+      "source_class": "pro",
+      "tags": [
+        "pro",
+        "tgav1",
+        "mid"
+      ],
+      "intensity": 4,
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
+      "rank": 1,
+      "rights_status": "external-public-source",
+      "active": true,
+      "baseline": {
+        "canonical": "Velvet v0.9.6 + Exposure Compatibility 2026-09-19",
+        "profiles": {
+          "mix": {
+            "eligible": true,
+            "score": 2.4,
+            "run_cap": 8,
+            "target_share": 0.4,
+            "max_rank": 30,
+            "exposure_tier": "unknown",
+            "exposure_estimate_tier": "medium",
+            "exposure_basis": "source-prior",
+            "exposure_confidence": 0.35,
+            "intensity": 3.4,
+            "post_jp": true,
+            "post_female": false,
+            "age_target": false
+          },
+          "pro": {
+            "eligible": true,
+            "score": 2.5,
+            "run_cap": 7,
+            "target_share": 0,
+            "max_rank": 30,
+            "exposure_tier": "unknown",
+            "exposure_estimate_tier": "medium",
+            "exposure_basis": "source-prior",
+            "exposure_confidence": 0.35,
+            "intensity": 3.4,
+            "post_jp": true,
+            "post_female": false,
+            "age_target": false
+          },
+          "max": {
+            "eligible": true,
+            "score": 2.72,
+            "run_cap": 5,
+            "target_share": 0,
+            "max_rank": 100,
+            "exposure_tier": "unknown",
+            "exposure_estimate_tier": "high",
+            "exposure_basis": "source-prior",
+            "exposure_confidence": 0.35,
+            "intensity": 4,
+            "post_jp": true,
+            "post_female": false,
+            "age_target": false
+          }
+        }
+      },
+      "source_snapshot_recovered": false
+    },
+    {
+      "id": "xrank:TGAV1:1663567314024022019",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1663567314024022019/pu/img/LjdYvcoLE_KhJk1O.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -76,8 +147,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1723625685309362176",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1723625685309362176/pu/img/THd-L-44yMfCERVh.jpg:small",
+      "id": "xrank:TGAV1:1818987102455160832",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1818987102455160832/img/-5E8O07jGGZy5nFS.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -147,8 +218,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2119401775233118208",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2119401775233118208/img/hSX_r6E2yg_HXqdW.jpg:small",
+      "id": "xrank:TGAV1:2038073740794486784",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2038073740794486784/img/zq94sXy4XqaTVBc4.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -218,8 +289,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1608819097906872320",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1608819097906872320/pu/img/tRbbDUgHO_0JjSS1.jpg:small",
+      "id": "xrank:TGAV1:1649729706319822850",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1649729706319822850/pu/img/Du5qHFMnZB_xTElV.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -289,8 +360,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1679430220917665792",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1679430220917665792/pu/img/57LUdKHF3OJ0UjUM.jpg:small",
+      "id": "xrank:TGAV1:1809528804198825984",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1809528804198825984/img/FAWVVZiGmV3uIF2v.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -360,8 +431,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1785445310472626176",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1785445310472626176/img/x75paVJftmQCY_kH.jpg:small",
+      "id": "xrank:TGAV1:2071931513575231488",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2071931513575231488/img/E4ijpvpUJ1-tQwaG.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -431,8 +502,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1991501364468551681",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1991501364468551681/img/0CZ780M3ooU6rVNH.jpg:small",
+      "id": "xrank:TGAV1:1785664467659051009",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1785664467659051009/img/2KMYtEz4q5uEzoHv.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -502,8 +573,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1791081739357716480",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1791081739357716480/img/XyrX0arHV1CmY1Vp.jpg:small",
+      "id": "xrank:TGAV1:2116367484869623808",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2116367484869623808/img/P5BUTVJwRaNcLRE_.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -573,8 +644,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1769986035168272384",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1769986035168272384/pu/img/NOKd0uInUGqdp0DG.jpg:small",
+      "id": "xrank:TGAV1:1760665847478272000",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1760665847478272000/img/z2DZp2TxVFffsSOn.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -644,8 +715,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2100765061052796928",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2100765061052796928/img/NMWd4N7VaigNkPTv.jpg:small",
+      "id": "xrank:TGAV1:1614840526297272323",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1614840526297272323/pu/img/KR4lmn2OcSZs-jyS.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -715,8 +786,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1631627299887149056",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1631627299887149056/pu/img/LUGaPT2Gzgtducf-.jpg:small",
+      "id": "xrank:TGAV1:1833807224504008704",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1833807224504008704/img/487Yu74uuad_C6Ms.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -786,8 +857,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1762898011917836288",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1762898011917836288/img/KTwF49aMXspJPRLj.jpg:small",
+      "id": "xrank:TGAV1:1809582421320298499",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1809582421320298499/pu/img/M8oSRCTdGEguMHNY.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -857,8 +928,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2126852772050194432",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2126852772050194432/img/-CuPqNk4Nhi34Vmf.jpg:small",
+      "id": "xrank:TGAV1:1819676366826242048",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1819676366826242048/img/2_GhtVL3G95fPAAC.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -928,8 +999,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2110613153860177920",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2110613153860177920/img/dZd9TSINUK1s55cD.jpg:small",
+      "id": "xrank:TGAV1:1759208980524703744",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1759208980524703744/pu/img/9WcLfs0Prs0_0wE9.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -999,8 +1070,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1786351325917351936",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1786351325917351936/pu/img/6cFHaLEyaZNfF485.jpg:small",
+      "id": "xrank:TGAV1:1779350471171506177",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1779350471171506177/img/RVgtci8iQ9QSitrr.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1070,8 +1141,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1797604624217903105",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1797604624217903105/pu/img/JIrPveVn6JVt1cEb.jpg:small",
+      "id": "xrank:TGAV1:1700143280774631424",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1700143280774631424/pu/img/X5-BTC6LTp8EU6EU.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1141,8 +1212,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1741265351277748224",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1741265351277748224/img/XVRof3BKXJ_R2SL0.jpg:small",
+      "id": "xrank:TGAV1:1834737557651046401",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1834737557651046401/img/UmuhKMsBtPTojQTF.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1212,8 +1283,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1765749869447462912",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1765749869447462912/img/iQ1YK75KZulZxlCd.jpg:small",
+      "id": "xrank:TGAV1:2117198298436268032",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2117198298436268032/img/4HjiK3nbaAPOTuqI.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1283,8 +1354,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1825827934546046977",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1825827934546046977/img/Sd4QMJ4SnT6N71z2.jpg:small",
+      "id": "xrank:TGAV1:1901586959388246016",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1901586959388246016/img/y42F_08fllo85Wno.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1354,8 +1425,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1705917130578026496",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1705917130578026496/pu/img/Bo55Pv3ADSziusFn.jpg:small",
+      "id": "xrank:TGAV1:1806412197456945152",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1806412197456945152/pu/img/S9dQYikdgiYkaECN.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1425,8 +1496,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2089043916364648448",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2089043916364648448/img/ctWjAipYYH6ONoP0.jpg:small",
+      "id": "xrank:TGAV1:1902332965235126275",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1902332965235126275/pu/img/tISmEmmkaKSqxUYl.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1496,8 +1567,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1634160234112634880",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1634160234112634880/img/u4jB5A97XDLm1F2Z.jpg:small",
+      "id": "xrank:TGAV1:1923704415233478656",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1923704415233478656/img/LZSAUPa-hjhEFGsJ.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1567,8 +1638,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1739956830665846784",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1739956830665846784/img/cspKGQWrXkvrPOX-.jpg:small",
+      "id": "xrank:TGAV1:2118567103712387072",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2118567103712387072/img/jppIX_JjERHYMUmC.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1638,8 +1709,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2099133493792137216",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2099133493792137216/img/Jj6e7ncC47nTaefF.jpg:small",
+      "id": "xrank:TGAV1:2112698161575628800",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2112698161575628800/img/Jr1S-cvSmA53zbzb.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1709,8 +1780,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2052305449840680960",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2052305449840680960/img/aT4jQeJ3ITzRvBQc.jpg:small",
+      "id": "xrank:TGAV1:1659833779522007041",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1659833779522007041/pu/img/oQ9U4DQzDpIL7Zid.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1780,8 +1851,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1933112618417565696",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1933112618417565696/img/vbnZMgviY71rUU4d.jpg:small",
+      "id": "xrank:TGAV1:1832392185897013248",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1832392185897013248/pu/img/C2rduUJpwQoSHXzs.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1851,8 +1922,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2102387066298609664",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2102387066298609664/img/DYjHVFL7-ue3AbLL.jpg:small",
+      "id": "xrank:TGAV1:1791510252397187072",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1791510252397187072/pu/img/As_lsvA-oOB7DFFj.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1922,8 +1993,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1749749586871410688",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1749749586871410688/pu/img/4SPoO7BUzykMRtMQ.jpg:small",
+      "id": "xrank:TGAV1:httpspbstwimgcommediaHV0DHBWQAAzOlAjpgsmall",
+      "image_url": "https://pbs.twimg.com/media/HV0-DHBWQAAzOlA.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -1993,8 +2064,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1921853975839838208",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1921853975839838208/img/hZYkx51ibu3uKIcX.jpg:small",
+      "id": "xrank:TGAV1:1749080540014411776",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1749080540014411776/pu/img/8JkPYvN7jO-RcuCp.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2064,8 +2135,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1755549088102379520",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1755549088102379520/img/jjDgtdWM7wXE8WR1.jpg:small",
+      "id": "xrank:TGAV1:1803345114812784640",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1803345114812784640/img/r-WY2i5mJXPbE00a.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2105,8 +2176,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2121245692803031040",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2121245692803031040/img/eqRcv2vPkdjPHIXa.jpg:small",
+      "id": "xrank:TGAV1:1781661030235389953",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1781661030235389953/pu/img/u2EA4NqUlsT_ictK.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2146,8 +2217,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2089861022635245568",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2089861022635245568/img/dSjUIIJPD324XLeN.jpg:small",
+      "id": "xrank:TGAV1:1790578862692442112",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1790578862692442112/pu/img/_YlRQbo1ODElfUJt.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2187,8 +2258,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1802652325280092160",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1802652325280092160/pu/img/lbIrRHiWbGZ82IY_.jpg:small",
+      "id": "xrank:TGAV1:1793654221725908992",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1793654221725908992/img/6TcpBdMIOfxW-TPJ.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2228,8 +2299,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2119382970708672512",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2119382970708672512/img/q6DADEhh84I4Nlux.jpg:small",
+      "id": "xrank:TGAV1:2094640214853750784",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2094640214853750784/img/zKzvWwOITMR86xlP.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2269,8 +2340,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1820412242049032192",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1820412242049032192/img/PUHSzDbHS6ZG2xM3.jpg:small",
+      "id": "xrank:TGAV1:1401881414597890052",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1401881414597890052/pu/img/QcgJT8LIrpb9NkLg.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2310,8 +2381,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1931285281413763072",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1931285281413763072/img/t7Wgke1y_NoRstUV.jpg:small",
+      "id": "xrank:TGAV1:1753734882625548288",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1753734882625548288/img/7o1atfMOZrOJjljU.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2351,8 +2422,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1812768432451883008",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1812768432451883008/img/RumSwtmaaYm_UEjP.jpg:small",
+      "id": "xrank:TGAV1:2084969391851266048",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2084969391851266048/img/N01EHyN1Pazzyvxs.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2392,8 +2463,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1809722913857368064",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1809722913857368064/pu/img/8Oq3Ph5-rflC48Fy.jpg:small",
+      "id": "xrank:TGAV1:1628368545150308352",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1628368545150308352/pu/img/nOaLt7cMzz0EaPSX.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2433,8 +2504,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1761588070917586944",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1761588070917586944/pu/img/5Lwae7kZDdu6r23d.jpg:small",
+      "id": "xrank:TGAV1:1766785686454288384",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1766785686454288384/pu/img/EuMfFFfnyPeXwcnT.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2474,8 +2545,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1706286828037550080",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1706286828037550080/img/3bP6FVzhMZ3W2AJa.jpg:small",
+      "id": "xrank:TGAV1:1935327879631425536",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1935327879631425536/img/xqEZS4YhidmMesWU.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2515,8 +2586,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1792822675536314368",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1792822675536314368/pu/img/QbHTu3LV25f9XUc_.jpg:small",
+      "id": "xrank:TGAV1:1787475796959113217",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1787475796959113217/img/vkGCPDvCZW6PXs71.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2556,8 +2627,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1784493670118666240",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1784493670118666240/pu/img/yDg3i-IN45Dki3wL.jpg:small",
+      "id": "xrank:TGAV1:1808784211375239168",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1808784211375239168/pu/img/8hGiveQ0HDuqTd71.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2597,8 +2668,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1702319397870927872",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1702319397870927872/pu/img/OzS7RCUc6cY3yUcn.jpg:small",
+      "id": "xrank:TGAV1:1787800680314585088",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1787800680314585088/img/0_Uh296k55_DvX_m.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2638,8 +2709,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2104423289938489344",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2104423289938489344/img/_Sde34oq56H-ba_p.jpg:small",
+      "id": "xrank:TGAV1:2121963513065480193",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2121963513065480193/img/IVNOgSCMVsP6nyPF.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2679,8 +2750,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2107650370860371968",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2107650370860371968/img/t48j0o9p5NOOvb8F.jpg:small",
+      "id": "xrank:TGAV1:1786119369065648128",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1786119369065648128/img/vtG84HRhm2gtGhbM.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2720,8 +2791,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1886828646129917953",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1886828646129917953/pu/img/1nqbmtmxzNh3N5qa.jpg:small",
+      "id": "xrank:TGAV1:2103025026865778688",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2103025026865778688/img/yPIILtJZ352Iy3YX.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2761,8 +2832,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1782746868805746688",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1782746868805746688/pu/img/3OJXA3QOtZJtgj18.jpg:small",
+      "id": "xrank:TGAV1:2094405529150128128",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2094405529150128128/img/KlK1GztFRF4UiJFI.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2802,8 +2873,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1492151453531529216:17778319360/img/bJ923R0DJhzxOx4y.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1491755017778319360/img/bJ923R0DJhzxOx4y.jpg",
+      "id": "xrank:TG1W:1542522607257255937",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1542522607257255937/pu/img/E96uPUgq9JFbHuVN.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -2815,8 +2886,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1492151453531529216",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 1,
       "rights_status": "external-public-source",
       "active": true,
@@ -2843,8 +2914,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1899234591174766592",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1899234591174766592/img/JUghjBdCClwN4Qza.jpg:small",
+      "id": "xrank:TGAV1:2028075801573560320",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2028075801573560320/img/w1ddGkrHl-BB_3Be.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2884,8 +2955,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2096070620299812864",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2096070620299812864/img/QwH-IYX7c8B4otwd.jpg:small",
+      "id": "xrank:TGAV1:2123707043731353600",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2123707043731353600/img/eaHCRXCeJD8Wd3kl.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2925,8 +2996,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2094355922160398336",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2094355922160398336/img/XsK_WRVnuGSw1inn.jpg:small",
+      "id": "xrank:TGAV1:1748562203110989824",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1748562203110989824/pu/img/-ib1NSN44POCn3__.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -2966,8 +3037,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1750836583304253440",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1750836583304253440/img/C82Xh0D2EKnN2v_o.jpg:small",
+      "id": "xrank:TGAV1:1724092865612292096",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1724092865612292096/pu/img/UJD0KxsPD7XzEjkb.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3007,8 +3078,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1761185669454643200",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1761185669454643200/pu/img/_MeLGj8Ku8Pxw2qo.jpg:small",
+      "id": "xrank:TGAV1:1934601643783524352",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1934601643783524352/img/ulP-o27xgXBtfZ0-.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3048,8 +3119,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1723680242085322752",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1723680242085322752/pu/img/1MAnQRwNsh-Kh041.jpg:small",
+      "id": "xrank:TGAV1:1804325506931986432",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1804325506931986432/img/LkSbjSE-j8CO-lR8.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3089,8 +3160,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2106327018312962048",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2106327018312962048/img/AQsNyJLGEa2MNL4W.jpg:small",
+      "id": "xrank:TGAV1:1654099069957185536",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1654099069957185536/pu/img/UmTGdlfxT-0vP_ro.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3130,8 +3201,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2050504789482758144",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2050504789482758144/img/sZbqLpv5Q3p7-CtK.jpg:small",
+      "id": "xrank:TGAV1:1765732936257822720",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1765732936257822720/pu/img/qvbkSM7LRwNwBv9d.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3171,8 +3242,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1745399289973776384",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1745399289973776384/img/cPpIWEK68zlTX5-A.jpg:small",
+      "id": "xrank:TGAV1:1775520277755203584",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1775520277755203584/img/48eLBKa46rMCVty1.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3212,8 +3283,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1416604883323478023",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1416604883323478023/pu/img/Kpi2xt7_a_oSulhN.jpg:small",
+      "id": "xrank:TGAV1:2097342445281554433",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2097342445281554433/img/IOFqKDBFra9mCCgQ.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3253,8 +3324,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2111000733525184512",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2111000733525184512/img/WZeNNJkBFzAj8spx.jpg:small",
+      "id": "xrank:TGAV1:1818522592011337728",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1818522592011337728/pu/img/49foTTEThBu7QGGL.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3294,8 +3365,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2081043377572003840",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2081043377572003840/img/3lND10ZUhreA4M2t.jpg:small",
+      "id": "xrank:TGAV1:1930830661881143296",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1930830661881143296/img/FiKPdKetVVpC30rW.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3335,8 +3406,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:2020422859521404928",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2020422859521404928/img/vKaX4EYOsm6-qcec.jpg",
+      "id": "xrank:TGAma:1801797357820071936",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1801797357820071936/img/PwO9VfLNZji1s7Q_.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -3391,8 +3462,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1754379838855811072",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1754379838855811072/pu/img/ZjFNOB08XUbSch80.jpg:small",
+      "id": "xrank:TGAV1:2121487877410562048",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2121487877410562048/img/SO-0f0sMDnOukdoN.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3432,8 +3503,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1990363152283013121",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1990363152283013121/img/BfF5Ug7WXrCQJGtY.jpg",
+      "id": "xrank:TGAma:2092109778285916160",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2092109778285916160/img/Z1YTd9TL-bugLeZc.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -3488,8 +3559,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2118292083643645952",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2118292083643645952/img/Dt8pp3Oxk2UN4s7z.jpg:small",
+      "id": "xrank:TGAV1:2104407794892124160",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2104407794892124160/img/djnkgrxCj4c0tWP3.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3529,8 +3600,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1995072440167550976",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1995072440167550976/img/hc5S2uGBo6hb1bQd.jpg",
+      "id": "xrank:TGAma:1825462794596368384",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1825462794596368384/img/C9GhwI6TvRjj35XO.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -3585,8 +3656,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1780173414030094336",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1780173414030094336/img/lGYASZPrWNNE22dg.jpg:small",
+      "id": "xrank:TGAV1:1791389972769259520",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1791389972769259520/pu/img/Qn4D-mphbeu30nSy.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3626,8 +3697,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1737777474094948353",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1737777474094948353/pu/img/tT5oIoD1dFb9ptpn.jpg:small",
+      "id": "xrank:TGAma:2007008893889826816",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2007008893889826816/img/Wly-smGUXHIkKc0q.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -3682,8 +3753,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2091669792759681024",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2091669792759681024/img/b-IukUJ5HjKFilqf.jpg:small",
+      "id": "xrank:TGAV1:1787093229990789120",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1787093229990789120/img/ioNhSV_TGb92i_do.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3723,8 +3794,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1760311502060527616",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1760311502060527616/pu/img/G9yMMacOc6g8-fI_.jpg:small",
+      "id": "xrank:TGAma:1817186866996883456",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1817186866996883456/img/dWOhFqgHBmvolmWu.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -3779,8 +3850,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2097666050133561344",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2097666050133561344/img/1z5ZuV7xZ34_jc-8.jpg:small",
+      "id": "xrank:TGAV1:1817519261398777856",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1817519261398777856/pu/img/dEZV46u1v0zvdfaZ.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3820,8 +3891,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:2003748549994160128",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2003748549994160128/img/5MfCTZygUxAPvOCp.jpg",
+      "id": "xrank:TGAma:1731061253983109121",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1731061253983109121/pu/img/GOKQWuvL-vCqL4L1.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -3876,8 +3947,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1763385384371892224",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1763385384371892224/pu/img/14YUdmHdFv2ALHyh.jpg:small",
+      "id": "xrank:TGAV1:2113207010099376128",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2113207010099376128/img/z7kE50Mp0Nbn6H8y.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -3917,8 +3988,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1984944560972484608",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1984944560972484608/img/6-kZMWqiCTnO7rTZ.jpg",
+      "id": "xrank:TGAma:1790714705910411265",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1790714705910411265/pu/img/fLz5hPQctrko8HDk.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -3973,8 +4044,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2107805524876226561",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2107805524876226561/img/MfZ3vtsDLEDJrGjC.jpg:small",
+      "id": "xrank:TGAV1:1801253324018356224",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1801253324018356224/img/-siFsoo0h9skVjuV.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4014,8 +4085,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1980645010610569216",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1980645010610569216/img/x9mWIhALXgfJj_Hc.jpg",
+      "id": "xrank:TGAma:1775837115726917632",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1775837115726917632/pu/img/SdjlzXTctT3nyRlD.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4070,8 +4141,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1722967259701014528",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1722967259701014528/img/638P3z6fnJw3rKrk.jpg:small",
+      "id": "xrank:TGAV1:1690991698661580800",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1690991698661580800/pu/img/YRVkaSIqELYLxZ3F.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4111,8 +4182,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1728066634764693504",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1728066634764693504/img/3tHKSfW88dvh_c8h.jpg",
+      "id": "xrank:TGAma:2048235722046640128",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2048235722046640128/img/wae3U1GXh9Z6XYs_.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4167,8 +4238,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2095715776380784640",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2095715776380784640/img/6Htdgij4jC45kZJs.jpg:small",
+      "id": "xrank:TGAV1:1762658367892578304",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1762658367892578304/img/-IehS4dKBbaUbSad.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4208,8 +4279,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1791398518479073280",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1791398518479073280/pu/img/1_5pL8HsH-eYghCl.jpg:small",
+      "id": "xrank:TGAma:1847985338687311872",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1847985338687311872/pu/img/hAc85QlWFYp5-esR.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4264,8 +4335,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1821442003931942912",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1821442003931942912/img/O3V0AVcES8Ul96YY.jpg:small",
+      "id": "xrank:TGAV1:1736716792209534976",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1736716792209534976/pu/img/lF6ZK4ZUDJBOqUyy.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4305,8 +4376,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1995084023539077121",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1995084023539077121/img/A-7nGr__6f9K5MJv.jpg",
+      "id": "xrank:TGAma:1752179591723282432",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1752179591723282432/img/amA9IZDIQT0wygEt.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4361,8 +4432,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2121848625106190336",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2121848625106190336/img/RAktM5xA05VARlxn.jpg:small",
+      "id": "xrank:TGAV1:1710614901323137024",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1710614901323137024/pu/img/qbTsdICt4XfrCXTM.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4402,8 +4473,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:2097280557558444032",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2097280557558444032/img/jvqfWwZCUzg4KrNj.jpg",
+      "id": "xrank:TGAma:1985610102909677568",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1985610102909677568/img/oDldRmUURenxwsNu.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4458,8 +4529,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1786672210968727552",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1786672210968727552/pu/img/E33aIILRAqTA9Kox.jpg:small",
+      "id": "xrank:TGAV1:1775852788892999680",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1775852788892999680/img/0iRJ_JnEbIkvxSYV.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4499,8 +4570,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1766742329413758977",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1766742329413758977/img/Fz3_Sc1QKcMpiFU8.jpg:small",
+      "id": "xrank:TGAma:1970271216931131392",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1970271216931131392/img/Cu9jBu6D638WvDwn.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4555,8 +4626,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1790221227199799296",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1790221227199799296/pu/img/aebkTt9AgITNSnMo.jpg:small",
+      "id": "xrank:TGAV1:1814488715374538753",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1814488715374538753/pu/img/fjtsXe3bDnV5y-_U.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4596,8 +4667,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1896424690186584064",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1896424690186584064/img/rLwrl5MR3fWVNQAk.jpg",
+      "id": "xrank:TGAma:1736715022259367936",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1736715022259367936/pu/img/zVJSVaIFsi7aB59s.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4652,8 +4723,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1720060576376946688",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1720060576376946688/pu/img/gzFihJaD6aSyWMyW.jpg:small",
+      "id": "xrank:TGAV1:2111063395621576704",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2111063395621576704/img/OBz2XeOTcTb_80Mf.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4693,8 +4764,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1759185083502637056",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1759185083502637056/pu/img/eOaxBM0YGhjDUQsV.jpg",
+      "id": "xrank:TGAma:1780144109329739776",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1780144109329739776/img/xrgQ3EXCSyRTw_Is.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4749,8 +4820,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:2117569629250052096",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2117569629250052096/img/Ut3FspF7EtHRtHql.jpg:small",
+      "id": "xrank:TGAV1:1725504245179543552",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1725504245179543552/pu/img/VyLaBRJdi5RzUby9.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4790,8 +4861,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1697400391670112256",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1697400391670112256/pu/img/dGnpTV8lWLusn0Ec.jpg:small",
+      "id": "xrank:TGAma:1726375885207732225",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1726375885207732225/img/UB2Z1nAx_bxqPN2u.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4846,8 +4917,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1831903185033949184",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1831903185033949184/pu/img/CwTCrW_5VIEwEq9n.jpg:small",
+      "id": "xrank:TGAV1:1974823370010341376",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1974823370010341376/img/EbJeFjmtJUHI1mA-.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4887,8 +4958,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1754169028569071616",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1754169028569071616/pu/img/0wpYuNVheItHnNXT.jpg:small",
+      "id": "xrank:TGAma:1942166653372125184",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1942166653372125184/img/ePmGsuyOszN4WZSs.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -4943,8 +5014,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1806629390878711808",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1806629390878711808/pu/img/5nlbxUETWMAupqlu.jpg:small",
+      "id": "xrank:TGAV1:2106617763469176832",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2106617763469176832/img/N3HfSMS0hscj1vfn.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -4984,8 +5055,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1732380350465335296",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1732380350465335296/img/WvPKTmM_2tzLWEYr.jpg:small",
+      "id": "xrank:TGAma:2028421162032848896",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2028421162032848896/img/trsTIpEcvVTrmDjX.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5040,8 +5111,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1637051365250990081",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1637051365250990081/pu/img/WnAqkmyCh23esIrx.jpg:small",
+      "id": "xrank:TGAV1:1801470590500433920",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1801470590500433920/img/r0C5W7_4RmT3FRva.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -5081,8 +5152,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1403656993244516354",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1403656993244516354/pu/img/UoyM6GHDylxcWBSi.jpg:small",
+      "id": "xrank:TGAma:1786365692599771136",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1786365692599771136/img/9isubuhS_pl0J2ZE.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5137,8 +5208,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1772904489475014656",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1772904489475014656/img/p43dp67tQnDxHWpB.jpg:small",
+      "id": "xrank:TGAV1:1779840185167228928",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1779840185167228928/pu/img/EUeiFKNTsuklhYNs.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -5178,8 +5249,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1759028642733346816",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1759028642733346816/pu/img/rsypT2sRUbwsTC7v.jpg:small",
+      "id": "xrank:TGAma:1729059865514168321",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1729059865514168321/pu/img/f5EiHZVGZLGZfzKq.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5234,8 +5305,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV1:1775069805227438081",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1775069805227438081/img/sdRI9ua6CN5Flodm.jpg:small",
+      "id": "xrank:TGAV1:2082096899046477825",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2082096899046477825/img/y6Qb1-SVEWeKSd0s.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAV1",
@@ -5275,8 +5346,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1964323469568692225",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1964323469568692225/img/b4N7rvxlx5meOT2J.jpg",
+      "id": "xrank:TGAma:2081695007690657792",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2081695007690657792/img/IhXGFvF_Rzx2y3Fb.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5331,8 +5402,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1776454092862423040",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1776454092862423040/img/zRczsg9bT8C6zsXP.jpg",
+      "id": "xrank:TGAma:2009930243650510848",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2009930243650510848/img/tL-kMVBpSmQqc2tM.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5387,8 +5458,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1768217423961010176",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1768217423961010176/pu/img/R66VDMhZAu9lNZwX.jpg:small",
+      "id": "xrank:TGAma:1827214431610404864",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1827214431610404864/pu/img/il8j8Wm1cUghpJpZ.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5443,8 +5514,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1791054223158976512",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1791054223158976512/img/iJcKdF37B-kdXbf1.jpg:small",
+      "id": "xrank:TGAma:1754050533630124032",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1754050533630124032/img/4IgnvALyJw1Pdpey.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5499,8 +5570,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1776996569910480896",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1776996569910480896/pu/img/kYs7fwXAMNIkFDAb.jpg:small",
+      "id": "xrank:TGAma:httpspbstwimgcomtweetvideothumbG4WdbE4bIAASQ8sjpg",
+      "image_url": "https://pbs.twimg.com/tweet_video_thumb/G4WdbE4bIAASQ8s.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5555,8 +5626,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:httpspbstwimgcomtweetvideothumbGL7xc8vbQAAKbxcjpgsmall",
-      "image_url": "https://pbs.twimg.com/tweet_video_thumb/GL7xc8vbQAAKbxc.jpg:small",
+      "id": "xrank:TGAma:2003239156793909248",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2003239156793909248/img/UWKy1nDsDaeBJ0-h.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5611,8 +5682,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:2002296063332593664",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2002296063332593664/img/4Jkz9NA0jZo1-Gvb.jpg",
+      "id": "xrank:TGAma:2097280557558444032",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2097280557558444032/img/jvqfWwZCUzg4KrNj.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5667,8 +5738,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1767511334135197696",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1767511334135197696/pu/img/fRNYeAEJash0m4kD.jpg:small",
+      "id": "xrank:TGAma:1957777869549248512",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1957777869549248512/img/Uav09b2j-nKZ3e0K.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5723,8 +5794,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1774736331824103424",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1774736331824103424/pu/img/zJWm8kOE2Ly5BCmb.jpg",
+      "id": "xrank:TGAma:1747886491362381824",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1747886491362381824/pu/img/qMbdyrqIMgFjh2Xs.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5779,8 +5850,64 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1808833675787972615",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1808833675787972615/img/kyuCS8XJtGEhf-0V.jpg",
+      "id": "xrank:TGAma:1671126390362759170",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1671126390362759170/pu/img/xaKxZwogZTS9BPI9.jpg",
+      "thumb_url": null,
+      "title": "",
+      "source": "TGAma",
+      "source_label": "TG素人",
+      "source_class": "personal",
+      "tags": [
+        "personal",
+        "tgama",
+        "mid"
+      ],
+      "intensity": 3.4,
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
+      "rank": 31,
+      "rights_status": "external-public-source",
+      "active": true,
+      "baseline": {
+        "canonical": "Velvet v0.9.6 + Exposure Compatibility 2026-09-19",
+        "profiles": {
+          "personal": {
+            "eligible": true,
+            "score": 1.998,
+            "run_cap": 4,
+            "target_share": 0,
+            "max_rank": 100,
+            "exposure_tier": "unknown",
+            "exposure_estimate_tier": "low",
+            "exposure_basis": "source-prior",
+            "exposure_confidence": 0.35,
+            "intensity": 2.4,
+            "post_jp": false,
+            "post_female": false,
+            "age_target": false
+          },
+          "max": {
+            "eligible": true,
+            "score": 2.178,
+            "run_cap": 2,
+            "target_share": 0,
+            "max_rank": 100,
+            "exposure_tier": "unknown",
+            "exposure_estimate_tier": "medium",
+            "exposure_basis": "source-prior",
+            "exposure_confidence": 0.35,
+            "intensity": 3.4,
+            "post_jp": false,
+            "post_female": false,
+            "age_target": false
+          }
+        }
+      },
+      "source_snapshot_recovered": false
+    },
+    {
+      "id": "xrank:TGAma:1771845382898913280",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1771845382898913280/pu/img/6ocbB2ma10a4xVsX.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5835,8 +5962,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1783807456130555904",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1783807456130555904/pu/img/MK4Tbbri6BJJeDZN.jpg:small",
+      "id": "xrank:TGAma:1930977797776039936",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1930977797776039936/img/rdQCh5eYuoPE5FR8.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -5891,64 +6018,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:2003578555008188417",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2003578555008188417/img/J1lX4wWjQQpfN6qg.jpg",
-      "thumb_url": null,
-      "title": "",
-      "source": "TGAma",
-      "source_label": "TG素人",
-      "source_class": "personal",
-      "tags": [
-        "personal",
-        "tgama",
-        "mid"
-      ],
-      "intensity": 3.4,
-      "page_url": "https://x.com/sljafdosuahb01",
-      "handle": "sljafdosuahb01",
-      "rank": 34,
-      "rights_status": "external-public-source",
-      "active": true,
-      "baseline": {
-        "canonical": "Velvet v0.9.6 + Exposure Compatibility 2026-09-19",
-        "profiles": {
-          "personal": {
-            "eligible": true,
-            "score": 1.9878,
-            "run_cap": 4,
-            "target_share": 0,
-            "max_rank": 100,
-            "exposure_tier": "unknown",
-            "exposure_estimate_tier": "low",
-            "exposure_basis": "source-prior",
-            "exposure_confidence": 0.35,
-            "intensity": 2.4,
-            "post_jp": false,
-            "post_female": false,
-            "age_target": false
-          },
-          "max": {
-            "eligible": true,
-            "score": 2.1678,
-            "run_cap": 2,
-            "target_share": 0,
-            "max_rank": 100,
-            "exposure_tier": "unknown",
-            "exposure_estimate_tier": "medium",
-            "exposure_basis": "source-prior",
-            "exposure_confidence": 0.35,
-            "intensity": 3.4,
-            "post_jp": false,
-            "post_female": false,
-            "age_target": false
-          }
-        }
-      },
-      "source_snapshot_recovered": false
-    },
-    {
-      "id": "xrank:TGAma:1809155755217735680",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1809155755217735680/img/s7ODnH3mRIDxrbcF.jpg",
+      "id": "xrank:TGAma:1999390141841047555",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1999390141841047555/img/XjnHfO4sGhHglqzu.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6003,8 +6074,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1945117215524564992",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1945117215524564992/img/ucKhQcuWpPHBJgx1.jpg:small",
+      "id": "xrank:TGAma:2096948889303879680",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2096948889303879680/img/COI-IyGLxAHZdOrA.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6059,64 +6130,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:2054024521813049344",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2054024521813049344/img/OXl38yJl5vqukKXd.jpg",
-      "thumb_url": null,
-      "title": "",
-      "source": "TGAma",
-      "source_label": "TG素人",
-      "source_class": "personal",
-      "tags": [
-        "personal",
-        "tgama",
-        "mid"
-      ],
-      "intensity": 3.4,
-      "page_url": "https://x.com/sljafdosuahb01",
-      "handle": "sljafdosuahb01",
-      "rank": 37,
-      "rights_status": "external-public-source",
-      "active": true,
-      "baseline": {
-        "canonical": "Velvet v0.9.6 + Exposure Compatibility 2026-09-19",
-        "profiles": {
-          "personal": {
-            "eligible": true,
-            "score": 1.9776,
-            "run_cap": 4,
-            "target_share": 0,
-            "max_rank": 100,
-            "exposure_tier": "unknown",
-            "exposure_estimate_tier": "low",
-            "exposure_basis": "source-prior",
-            "exposure_confidence": 0.35,
-            "intensity": 2.4,
-            "post_jp": false,
-            "post_female": false,
-            "age_target": false
-          },
-          "max": {
-            "eligible": true,
-            "score": 2.1576,
-            "run_cap": 2,
-            "target_share": 0,
-            "max_rank": 100,
-            "exposure_tier": "unknown",
-            "exposure_estimate_tier": "medium",
-            "exposure_basis": "source-prior",
-            "exposure_confidence": 0.35,
-            "intensity": 3.4,
-            "post_jp": false,
-            "post_female": false,
-            "age_target": false
-          }
-        }
-      },
-      "source_snapshot_recovered": false
-    },
-    {
-      "id": "xrank:TGAma:1799547860280918016",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1799547860280918016/img/SJcyFpDL5vruI9P4.jpg",
+      "id": "xrank:TGAma:1832366745719304192",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1832366745719304192/pu/img/eTxytae-x9pgjRbw.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6171,8 +6186,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:2094800609069481984",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2094800609069481984/img/VIjLalgrdHHfnzbT.jpg",
+      "id": "xrank:TGAma:1809966180058451968",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1809966180058451968/pu/img/oV7g3hGSDwyvbM6G.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6227,8 +6242,64 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1720317007286222848",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1720317007286222848/pu/img/zCNr3NSJZ1bxQKEp.jpg:small",
+      "id": "xrank:TGAma:1975383442335617024",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1975383442335617024/img/bhuFK7MZOXolxIyX.jpg",
+      "thumb_url": null,
+      "title": "",
+      "source": "TGAma",
+      "source_label": "TG素人",
+      "source_class": "personal",
+      "tags": [
+        "personal",
+        "tgama",
+        "mid"
+      ],
+      "intensity": 3.4,
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
+      "rank": 40,
+      "rights_status": "external-public-source",
+      "active": true,
+      "baseline": {
+        "canonical": "Velvet v0.9.6 + Exposure Compatibility 2026-09-19",
+        "profiles": {
+          "personal": {
+            "eligible": true,
+            "score": 1.9674,
+            "run_cap": 4,
+            "target_share": 0,
+            "max_rank": 100,
+            "exposure_tier": "unknown",
+            "exposure_estimate_tier": "low",
+            "exposure_basis": "source-prior",
+            "exposure_confidence": 0.35,
+            "intensity": 2.4,
+            "post_jp": false,
+            "post_female": false,
+            "age_target": false
+          },
+          "max": {
+            "eligible": true,
+            "score": 2.1474,
+            "run_cap": 2,
+            "target_share": 0,
+            "max_rank": 100,
+            "exposure_tier": "unknown",
+            "exposure_estimate_tier": "medium",
+            "exposure_basis": "source-prior",
+            "exposure_confidence": 0.35,
+            "intensity": 3.4,
+            "post_jp": false,
+            "post_female": false,
+            "age_target": false
+          }
+        }
+      },
+      "source_snapshot_recovered": false
+    },
+    {
+      "id": "xrank:TGAma:1755980600513851392",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1755980600513851392/img/ZxWCtAFgnk-nUTZR.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6283,8 +6354,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1966106893581205504",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1966106893581205504/img/3vEtgEet9n2zI_DD.jpg",
+      "id": "xrank:TGAma:1294791145722007552",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1294791145722007552/pu/img/0sY3VEdSBaWAf1Sq.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6339,8 +6410,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1977024050615795719",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1977024050615795719/img/O18FG6wBFAHmvZwJ.jpg",
+      "id": "xrank:TGAma:1746548224817766400",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1746548224817766400/img/3TyS-UGDcnNRRkyH.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6395,8 +6466,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1871498738780549153:22866651136/img/60LeP8-c80T7U9z1.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1727305322866651136/img/60LeP8-c80T7U9z1.jpg",
+      "id": "xrank:TGAV2:status:1848004466236440966:43875585/pu/img/YGtblnCctSAmxcvi.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1832270187543875585/pu/img/YGtblnCctSAmxcvi.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -6408,8 +6479,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/ero_oni072/status/1871498738780549153",
-      "handle": "ero_oni072",
+      "page_url": "https://x.com/r18movies2021/status/1848004466236440966",
+      "handle": "r18movies2021",
       "rank": 2,
       "rights_status": "external-public-source",
       "active": true,
@@ -6451,8 +6522,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1942823955804401664",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1942823955804401664/img/O75jd0ReyMF7B4fl.jpg",
+      "id": "xrank:TGAma:2097910948929609728",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2097910948929609728/img/A6N4ghPijUThDkW1.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6507,8 +6578,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1950939868219273563:28244029440/img/UM5LCj41OksT2GWG.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1949911028244029440/img/UM5LCj41OksT2GWG.jpg",
+      "id": "xrank:TGAV2:status:1650627139069435904:11774209/pu/img/7_Sc2SU2XeOf2zSX.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1397962309511774209/pu/img/7_Sc2SU2XeOf2zSX.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -6520,8 +6591,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1950939868219273563",
-      "handle": "r18movies2021",
+      "page_url": "https://x.com/ero_oni072/status/1650627139069435904",
+      "handle": "ero_oni072",
       "rank": 3,
       "rights_status": "external-public-source",
       "active": true,
@@ -6563,8 +6634,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1943182819607613444",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1943182819607613444/img/9WIG-f7iIkAOG1gq.jpg:small",
+      "id": "xrank:TGAma:1791054223158976512",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1791054223158976512/img/iJcKdF37B-kdXbf1.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6619,8 +6690,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1934196988276539759:08442607616/img/S579r6nKhn7OFQL5.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1926450508442607616/img/S579r6nKhn7OFQL5.jpg",
+      "id": "xrank:TGAV2:status:1849757951902482925:78675200/pu/img/WzFMRR0LqBmONQaI.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1848564299578675200/pu/img/WzFMRR0LqBmONQaI.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -6632,8 +6703,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/sljafdosuahb01/status/1934196988276539759",
-      "handle": "sljafdosuahb01",
+      "page_url": "https://x.com/r18movies2021/status/1849757951902482925",
+      "handle": "r18movies2021",
       "rank": 4,
       "rights_status": "external-public-source",
       "active": true,
@@ -6675,8 +6746,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1766039238024503296",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1766039238024503296/pu/img/JM-rJqU_0B0e4MLF.jpg:small",
+      "id": "xrank:TGAma:1982037532859609088",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1982037532859609088/img/K85tSCCOt8ZfmLVe.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6731,8 +6802,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1631313556816949249:85645056/pu/img/EmeSdN6Kd2xDM2JL.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1620760541785645056/pu/img/EmeSdN6Kd2xDM2JL.jpg",
+      "id": "xrank:TGAV2:status:2023429823398646008:69067966467/img/bQZfJrCDSbx_1oL1.jpg",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2016076369067966467/img/bQZfJrCDSbx_1oL1.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -6744,8 +6815,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/ero_oni072/status/1631313556816949249",
-      "handle": "ero_oni072",
+      "page_url": "https://x.com/r18movies2021/status/2023429823398646008",
+      "handle": "r18movies2021",
       "rank": 5,
       "rights_status": "external-public-source",
       "active": true,
@@ -6787,8 +6858,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1748285374416449536",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1748285374416449536/pu/img/bDdGMxUhcVpj13Me.jpg:small",
+      "id": "xrank:TGAma:1968970325213036544",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1968970325213036544/img/1xaerz8zuZR3OSdn.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6843,8 +6914,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1852120959777657009:55907840/pu/img/D5vfCH52g0rkSXYS.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1851112433055907840/pu/img/D5vfCH52g0rkSXYS.jpg",
+      "id": "xrank:TGAV2:status:1620306676103663618:91035136/pu/img/YBCQsErrCSPtJBjc.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1531633781891035136/pu/img/YBCQsErrCSPtJBjc.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -6856,7 +6927,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1852120959777657009",
+      "page_url": "https://x.com/r18movies2021/status/1620306676103663618",
       "handle": "r18movies2021",
       "rank": 6,
       "rights_status": "external-public-source",
@@ -6899,8 +6970,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1981358017707720705",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1981358017707720705/img/Z_YLXgb1Lv-2S302.jpg",
+      "id": "xrank:TGAma:1784196199958142978",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1784196199958142978/img/Np587smNkXhDJFYu.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -6955,8 +7026,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1326837764197806080:53405698/pu/img/9r47h2sE8qTrA1kV.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1326837741653405698/pu/img/9r47h2sE8qTrA1kV.jpg",
+      "id": "xrank:TGAV2:status:1937099016216695094:77696178176/img/iVbWBJRX0BExt_yG.jpg",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1932577177696178176/img/iVbWBJRX0BExt_yG.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -6968,8 +7039,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/kr_9616/status/1326837764197806080",
-      "handle": "kr_9616",
+      "page_url": "https://x.com/sljafdosuahb01/status/1937099016216695094",
+      "handle": "sljafdosuahb01",
       "rank": 7,
       "rights_status": "external-public-source",
       "active": true,
@@ -7011,8 +7082,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1963586532067217411",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1963586532067217411/img/76NCsyoMnC_Mg7f-.jpg",
+      "id": "xrank:TGAma:2085653979590250496",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2085653979590250496/img/kDYXeaqA9JG8rdZo.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -7067,8 +7138,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1696155888589926445:24023808/pu/img/yXhuK4vWkpt7gkWv.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1631661962924023808/pu/img/yXhuK4vWkpt7gkWv.jpg",
+      "id": "xrank:TGAV2:status:1992939071627505761:94602995712/img/njNClpyBydylbppQ.jpg",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1990603794602995712/img/njNClpyBydylbppQ.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -7080,7 +7151,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1696155888589926445",
+      "page_url": "https://x.com/r18movies2021/status/1992939071627505761",
       "handle": "r18movies2021",
       "rank": 8,
       "rights_status": "external-public-source",
@@ -7123,8 +7194,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1978743442386911232",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1978743442386911232/img/j5QMswUcFMFM-yVx.jpg",
+      "id": "xrank:TGAma:1815900585880944640",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1815900585880944640/img/UA94ZjsKxleRCVIG.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -7179,8 +7250,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1884934773954757095:40613376/pu/img/A2qUsjz8u-xEsHjG.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1878361026640613376/pu/img/A2qUsjz8u-xEsHjG.jpg",
+      "id": "xrank:TGAV2:status:1837014019976351965:86528263/pu/img/GCcJIbPhrC_XAz65.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1654472089586528263/pu/img/GCcJIbPhrC_XAz65.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -7192,7 +7263,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1884934773954757095",
+      "page_url": "https://x.com/r18movies2021/status/1837014019976351965",
       "handle": "r18movies2021",
       "rank": 9,
       "rights_status": "external-public-source",
@@ -7235,8 +7306,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1529569177979469824",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1529569177979469824/pu/img/TTlYuZUfizOa2Z50.jpg:small",
+      "id": "xrank:TGAma:2094012653459136512",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2094012653459136512/img/-joeWpRyxHK08tB1.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -7291,8 +7362,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1838511400081330228:80698255360/img/eDM3LVcsKSumxGle.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1836128180698255360/img/eDM3LVcsKSumxGle.jpg",
+      "id": "xrank:TGAV2:status:1952935444519502081:48544256/pu/img/sNPnWoG16BnPrekT.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1951768085448544256/pu/img/sNPnWoG16BnPrekT.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -7304,8 +7375,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1838511400081330228",
-      "handle": "r18movies2021",
+      "page_url": "https://x.com/sljafdosuahb01/status/1952935444519502081",
+      "handle": "sljafdosuahb01",
       "rank": 10,
       "rights_status": "external-public-source",
       "active": true,
@@ -7347,8 +7418,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1722951611868413952",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1722951611868413952/pu/img/91bqJHidPnCpIUNj.jpg:small",
+      "id": "xrank:TGAma:2037776931085750272",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2037776931085750272/img/KTWQFPEz5QwvgbKc.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -7403,8 +7474,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1640355685979545600:89600768/pu/img/zrOEY26_hSZV5UcY.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1631943748589600768/pu/img/zrOEY26_hSZV5UcY.jpg",
+      "id": "xrank:TGAV2:status:1883135436585140566:63522816/pu/img/UBd2IryGZF-oQ4BE.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1882436692063522816/pu/img/UBd2IryGZF-oQ4BE.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -7416,8 +7487,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/ero_oni072/status/1640355685979545600",
-      "handle": "ero_oni072",
+      "page_url": "https://x.com/r18movies2021/status/1883135436585140566",
+      "handle": "r18movies2021",
       "rank": 11,
       "rights_status": "external-public-source",
       "active": true,
@@ -7459,8 +7530,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1785597464306958336",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1785597464306958336/img/FNxPR-gC8n0qXfVh.jpg:small",
+      "id": "xrank:TGAma:1717876172913340416",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1717876172913340416/pu/img/2NJhDOanp7jnLe0_.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -7515,8 +7586,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1845972940506255769:84969216/pu/img/WHh6ec1Msj8jLaVi.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1844506594584969216/pu/img/WHh6ec1Msj8jLaVi.jpg",
+      "id": "xrank:TGAV2:status:1864807195659112663:22167484417/img/JqmMWl6wh2S5j8zb.jpg",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1862191322167484417/img/JqmMWl6wh2S5j8zb.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -7528,8 +7599,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1845972940506255769",
-      "handle": "r18movies2021",
+      "page_url": "https://x.com/ero_oni072/status/1864807195659112663",
+      "handle": "ero_oni072",
       "rank": 12,
       "rights_status": "external-public-source",
       "active": true,
@@ -7571,8 +7642,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1967228453675266048",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1967228453675266048/img/EwgCriHtwDYpUOm2.jpg",
+      "id": "xrank:TGAma:1753344850228105216",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1753344850228105216/pu/img/c-TV_EbnbWQX6mzZ.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -7627,8 +7698,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:2009508049296540119:77162274816/img/bp-KM4z4pfWzZg4m.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2008298077162274816/img/bp-KM4z4pfWzZg4m.jpg",
+      "id": "xrank:TGAV2:status:1660545202099228674:46686467/pu/img/C32uBu9UEJBQotAZ.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1647154070346686467/pu/img/C32uBu9UEJBQotAZ.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -7640,7 +7711,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/ero_oni072/status/2009508049296540119",
+      "page_url": "https://x.com/ero_oni072/status/1660545202099228674",
       "handle": "ero_oni072",
       "rank": 13,
       "rights_status": "external-public-source",
@@ -7683,8 +7754,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1808828021497106432",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1808828021497106432/img/JrnSuj5yKvDj1RCg.jpg:small",
+      "id": "xrank:TGAma:1983735428521111552",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1983735428521111552/img/jUVGZPOivuwBf27r.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -7739,8 +7810,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1863425526054179036:12574208/pu/img/TbYOTO5R9_c6rEfP.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1862308253012574208/pu/img/TbYOTO5R9_c6rEfP.jpg",
+      "id": "xrank:TGAV2:status:1836299322931265658:08267776/pu/img/0HvxKwsGq3LfNIUN.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1835656002408267776/pu/img/0HvxKwsGq3LfNIUN.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -7752,8 +7823,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/sljafdosuahb01/status/1863425526054179036",
-      "handle": "sljafdosuahb01",
+      "page_url": "https://x.com/r18movies2021/status/1836299322931265658",
+      "handle": "r18movies2021",
       "rank": 14,
       "rights_status": "external-public-source",
       "active": true,
@@ -7795,8 +7866,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:2073383778094096385",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2073383778094096385/img/GAPhkTw8YlDL_0YH.jpg",
+      "id": "xrank:TGAma:2013217958051340288",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2013217958051340288/img/uCguHcyyvCx6Kfjc.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -7851,8 +7922,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1837112143201861751:06574336/pu/img/KHzK0i2ricH6cg0U.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1835862177506574336/pu/img/KHzK0i2ricH6cg0U.jpg",
+      "id": "xrank:TGAV2:status:1976596422360531339:48287744/pu/img/9lnJQIY3oRf1u43C.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1975882049648287744/pu/img/9lnJQIY3oRf1u43C.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -7864,8 +7935,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1837112143201861751",
-      "handle": "r18movies2021",
+      "page_url": "https://x.com/sljafdosuahb01/status/1976596422360531339",
+      "handle": "sljafdosuahb01",
       "rank": 15,
       "rights_status": "external-public-source",
       "active": true,
@@ -7907,8 +7978,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1816720725165920256",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1816720725165920256/img/2IQlSY0eiNPNtg-m.jpg:small",
+      "id": "xrank:TGAma:1800796295529132032",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1800796295529132032/pu/img/lyKjua5Xto7_EKFT.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -7963,8 +8034,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1851995253760495816:24709376/pu/img/AByfbASvgPD2z_cR.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1850463602324709376/pu/img/AByfbASvgPD2z_cR.jpg",
+      "id": "xrank:TGAV2:status:1889670998036979944:49841408/pu/img/rAxcU7OHNnwIffJX.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1885695537149841408/pu/img/rAxcU7OHNnwIffJX.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -7976,7 +8047,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1851995253760495816",
+      "page_url": "https://x.com/r18movies2021/status/1889670998036979944",
       "handle": "r18movies2021",
       "rank": 16,
       "rights_status": "external-public-source",
@@ -8019,8 +8090,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1993198175637897216",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1993198175637897216/img/QNsKsXKKEMvtJMNk.jpg",
+      "id": "xrank:TGAma:1952379970892058624",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1952379970892058624/img/uBoQhrdy5bkboovC.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -8075,8 +8146,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1920174495891140803:76771131392/img/2nlKy4QncpS0PPXU.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1917900876771131392/img/2nlKy4QncpS0PPXU.jpg",
+      "id": "xrank:TGAV2:status:1899045255699394899:67720988673/img/qVcSU65_LgCsb8dQ.jpg",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1896753167720988673/img/qVcSU65_LgCsb8dQ.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8088,8 +8159,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1920174495891140803",
-      "handle": "r18movies2021",
+      "page_url": "https://x.com/sljafdosuahb01/status/1899045255699394899",
+      "handle": "sljafdosuahb01",
       "rank": 17,
       "rights_status": "external-public-source",
       "active": true,
@@ -8131,8 +8202,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1772926728186597376",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1772926728186597376/img/5b1CCvycraRWX08j.jpg:small",
+      "id": "xrank:TGAma:1803787241577381888",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1803787241577381888/img/PjKCWS_AojlYSCwl.jpg:small",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -8187,8 +8258,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1941155382837276803:81579264/pu/img/2CPTKYW1CP9plocM.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1940781705981579264/pu/img/2CPTKYW1CP9plocM.jpg",
+      "id": "xrank:TGAV2:status:1988266099142758783:11539968/pu/img/VR9HwPqiyoh9_kRW.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1987892085811539968/pu/img/VR9HwPqiyoh9_kRW.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8200,7 +8271,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1941155382837276803",
+      "page_url": "https://x.com/r18movies2021/status/1988266099142758783",
       "handle": "r18movies2021",
       "rank": 18,
       "rights_status": "external-public-source",
@@ -8243,8 +8314,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAma:1754050533630124032",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1754050533630124032/img/4IgnvALyJw1Pdpey.jpg:small",
+      "id": "xrank:TGAma:1986777958300913664",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1986777958300913664/img/2pZEALdCGUNc54q3.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAma",
@@ -8299,8 +8370,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1993817425167704248:78460504066/img/tjt6Ul2UQOBJs5-E.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1991955978460504066/img/tjt6Ul2UQOBJs5-E.jpg",
+      "id": "xrank:TGAV2:status:2019468924769955855:73880320/pu/img/-dQZ-QafOumZEZVd.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2019050511773880320/pu/img/-dQZ-QafOumZEZVd.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8312,8 +8383,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/ero_oni072/status/1993817425167704248",
-      "handle": "ero_oni072",
+      "page_url": "https://x.com/r18movies2021/status/2019468924769955855",
+      "handle": "r18movies2021",
       "rank": 19,
       "rights_status": "external-public-source",
       "active": true,
@@ -8355,8 +8426,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1436177615820189718:29042380800/img/tWAQtFaaTI0BgZWU.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1434149629042380800/img/tWAQtFaaTI0BgZWU.jpg",
+      "id": "xrank:TG1W:1637852475821813761",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1637852475821813761/pu/img/GzEuC-GswlQM7Ww6.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -8368,8 +8439,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1436177615820189718",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 2,
       "rights_status": "external-public-source",
       "active": true,
@@ -8396,8 +8467,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:2024829129418588545:61393664/pu/img/YwCj4Zdce_BHXNY6.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2024010331761393664/pu/img/YwCj4Zdce_BHXNY6.jpg",
+      "id": "xrank:TGAV2:status:1660767901668737025:69285632/pu/img/t7le1wjzgAcUsjTf.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1660748183369285632/pu/img/t7le1wjzgAcUsjTf.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8409,7 +8480,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/2024829129418588545",
+      "page_url": "https://x.com/r18movies2021/status/1660767901668737025",
       "handle": "r18movies2021",
       "rank": 20,
       "rights_status": "external-public-source",
@@ -8452,8 +8523,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1544516488635199488:44825616386/img/VOTNKaewxKPWid0J.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1526189244825616386/img/VOTNKaewxKPWid0J.jpg",
+      "id": "xrank:TG1W:1442861228611620869",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1442861228611620869/pu/img/VF_pBRf4tFKVmu_7.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -8465,8 +8536,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1544516488635199488",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 3,
       "rights_status": "external-public-source",
       "active": true,
@@ -8493,8 +8564,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:2034404635625324829:.twimg.com/media/FqFGMBOaQAAvAJ_.jpg",
-      "image_url": "https://pbs.twimg.com/media/FqFGMBOaQAAvAJ_.jpg",
+      "id": "xrank:TGAV2:status:1864641065107771432:90222083/pu/img/HFqlcJASjQKO86ZS.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1857801568290222083/pu/img/HFqlcJASjQKO86ZS.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8506,8 +8577,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/ero_oni072/status/2034404635625324829",
-      "handle": "ero_oni072",
+      "page_url": "https://x.com/r18movies2021/status/1864641065107771432",
+      "handle": "r18movies2021",
       "rank": 21,
       "rights_status": "external-public-source",
       "active": true,
@@ -8549,8 +8620,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1370630708121702401:80108800/pu/img/gqPhbuvGms95jszH.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1370561782780108800/pu/img/gqPhbuvGms95jszH.jpg",
+      "id": "xrank:TG1W:1644540459807805446",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1644540459807805446/pu/img/PK_ZYj9UW-8N-buz.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -8562,8 +8633,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1370630708121702401",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 4,
       "rights_status": "external-public-source",
       "active": true,
@@ -8590,8 +8661,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1909602248675803255:84651264/pu/img/NM4m5z2qiP1Hd_GW.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1908353053184651264/pu/img/NM4m5z2qiP1Hd_GW.jpg",
+      "id": "xrank:TGAV2:status:1829722142650614061:58333696/pu/img/i82L56AKsMU7LWMB.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1715040314258333696/pu/img/i82L56AKsMU7LWMB.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8603,7 +8674,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1909602248675803255",
+      "page_url": "https://x.com/r18movies2021/status/1829722142650614061",
       "handle": "r18movies2021",
       "rank": 22,
       "rights_status": "external-public-source",
@@ -8646,8 +8717,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1434697861472550913:93833150467/img/0qe4Xcv6G_R-rXPg.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1434442693833150467/img/0qe4Xcv6G_R-rXPg.jpg",
+      "id": "xrank:TG1W:1603804707134222336",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1603804707134222336/img/_SWMcyqaNkP4GX0Y.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -8659,8 +8730,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1434697861472550913",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 5,
       "rights_status": "external-public-source",
       "active": true,
@@ -8687,8 +8758,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1862703266775339272:46603008/pu/img/sBPl0fvj5Rh1N-xH.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1861993130146603008/pu/img/sBPl0fvj5Rh1N-xH.jpg",
+      "id": "xrank:TGAV2:status:1623647901737160705:09618989056/img/dgKdQEMzQ8_f9g49.jpg",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1617593409618989056/img/dgKdQEMzQ8_f9g49.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8700,8 +8771,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/sljafdosuahb01/status/1862703266775339272",
-      "handle": "sljafdosuahb01",
+      "page_url": "https://x.com/ero_oni072/status/1623647901737160705",
+      "handle": "ero_oni072",
       "rank": 23,
       "rights_status": "external-public-source",
       "active": true,
@@ -8743,8 +8814,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1650092149059330049:09927344128/img/MJpBHnHMyWRCc6Ss.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1648767009927344128/img/MJpBHnHMyWRCc6Ss.jpg",
+      "id": "xrank:TG1W:1516980638263705600",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1516980638263705600/pu/img/R1FqBCx9oDvD8jvZ.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -8756,8 +8827,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1650092149059330049",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 6,
       "rights_status": "external-public-source",
       "active": true,
@@ -8784,8 +8855,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1948589218844102717:53540493312/img/QcT9vCYZ3SZOenQP.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1946457753540493312/img/QcT9vCYZ3SZOenQP.jpg",
+      "id": "xrank:TGAV2:status:1845733748282974486:50058757/pu/img/RyEmLJdGqKz2wUC1.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1844337922650058757/pu/img/RyEmLJdGqKz2wUC1.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8797,8 +8868,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/sljafdosuahb01/status/1948589218844102717",
-      "handle": "sljafdosuahb01",
+      "page_url": "https://x.com/r18movies2021/status/1845733748282974486",
+      "handle": "r18movies2021",
       "rank": 24,
       "rights_status": "external-public-source",
       "active": true,
@@ -8840,8 +8911,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1408696533193789442:95428947970/img/G07fNgGkqabXuCap.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1408614295428947970/img/G07fNgGkqabXuCap.jpg",
+      "id": "xrank:TG1W:1645590297488027649",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1645590297488027649/pu/img/TUfTSOKvP-2BaNBT.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -8853,8 +8924,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1408696533193789442",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 7,
       "rights_status": "external-public-source",
       "active": true,
@@ -8881,8 +8952,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1644301452733726721:36518656/pu/img/DiQo6fgfRLFrdPox.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1638245515736518656/pu/img/DiQo6fgfRLFrdPox.jpg",
+      "id": "xrank:TGAV2:status:1655513721916239875:05095680/pu/img/m2jDzdviJY1vHaWL.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1650137654305095680/pu/img/m2jDzdviJY1vHaWL.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8894,7 +8965,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/ero_oni072/status/1644301452733726721",
+      "page_url": "https://x.com/ero_oni072/status/1655513721916239875",
       "handle": "ero_oni072",
       "rank": 25,
       "rights_status": "external-public-source",
@@ -8937,8 +9008,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1547219294471086080:12783194118/img/-4ZMadg2Yp_gXCYb.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1513855812783194118/img/-4ZMadg2Yp_gXCYb.jpg",
+      "id": "xrank:TG1W:1379553086843199488",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1379553086843199488/pu/img/HDMcid0Gn3PPeOIF.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -8950,8 +9021,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1547219294471086080",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 8,
       "rights_status": "external-public-source",
       "active": true,
@@ -8978,8 +9049,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1841486057231327266:22153066496/img/rjCR28blzH6iM3WW.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1781686322153066496/img/rjCR28blzH6iM3WW.jpg",
+      "id": "xrank:TGAV2:status:1855656771219787989:42430720/pu/img/_HZA4ZGDHRVdWrXd.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1849987963142430720/pu/img/_HZA4ZGDHRVdWrXd.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -8991,7 +9062,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1841486057231327266",
+      "page_url": "https://x.com/r18movies2021/status/1855656771219787989",
       "handle": "r18movies2021",
       "rank": 26,
       "rights_status": "external-public-source",
@@ -9034,8 +9105,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1440284679488290816:19054938113/img/FbyGwXdgDCr3qJEJ.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1439873319054938113/img/FbyGwXdgDCr3qJEJ.jpg",
+      "id": "xrank:TG1W:1621466116462882818",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1621466116462882818/pu/img/XHH7KfRZd5rLohjR.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9047,8 +9118,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1440284679488290816",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 9,
       "rights_status": "external-public-source",
       "active": true,
@@ -9075,8 +9146,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1959599224477319308:41951488/pu/img/xofeRr4PzX9sFcLY.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1827721572741951488/pu/img/xofeRr4PzX9sFcLY.jpg",
+      "id": "xrank:TGAV2:status:1685972788396580865:28640258/pu/img/M6JgjJH53mCyixeb.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1670721458828640258/pu/img/M6JgjJH53mCyixeb.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -9088,8 +9159,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1959599224477319308",
-      "handle": "r18movies2021",
+      "page_url": "https://x.com/sljafdosuahb01/status/1685972788396580865",
+      "handle": "sljafdosuahb01",
       "rank": 27,
       "rights_status": "external-public-source",
       "active": true,
@@ -9131,8 +9202,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1390139253405978627:85086271489/img/HhUn6UUMZQFH6QM7.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1389387785086271489/img/HhUn6UUMZQFH6QM7.jpg",
+      "id": "xrank:TG1W:1618456535725924353",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1618456535725924353/pu/img/YyTwLLpbu-PdgRyr.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9144,8 +9215,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1390139253405978627",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 10,
       "rights_status": "external-public-source",
       "active": true,
@@ -9172,8 +9243,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1958371287472144650:97958385665/img/HRv8ISGeHbpkA-WK.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1934805997958385665/img/HRv8ISGeHbpkA-WK.jpg",
+      "id": "xrank:TGAV2:status:2011058485010768287:53220864/pu/img/woU723IR26xIF-x7.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1884603092253220864/pu/img/woU723IR26xIF-x7.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -9185,8 +9256,8 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/sljafdosuahb01/status/1958371287472144650",
-      "handle": "sljafdosuahb01",
+      "page_url": "https://x.com/r18movies2021/status/2011058485010768287",
+      "handle": "r18movies2021",
       "rank": 28,
       "rights_status": "external-public-source",
       "active": true,
@@ -9228,8 +9299,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1668120947499614208:09657345/pu/img/U1dSUmk0LkvrzsS4.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1667121747609657345/pu/img/U1dSUmk0LkvrzsS4.jpg",
+      "id": "xrank:TG1W:1255848684903739392",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1255848684903739392/pu/img/U_0nkfkFD16DWtlR.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9241,8 +9312,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1668120947499614208",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 11,
       "rights_status": "external-public-source",
       "active": true,
@@ -9269,8 +9340,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1619918767378812928:61818880/pu/img/B95hCktlXukS4HLM.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1619907832861818880/pu/img/B95hCktlXukS4HLM.jpg",
+      "id": "xrank:TGAV2:status:1893319992181170408:19200000/pu/img/4fdLZh2kjv4BLH1U.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1892949485619200000/pu/img/4fdLZh2kjv4BLH1U.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -9282,7 +9353,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1619918767378812928",
+      "page_url": "https://x.com/r18movies2021/status/1893319992181170408",
       "handle": "r18movies2021",
       "rank": 29,
       "rights_status": "external-public-source",
@@ -9325,8 +9396,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1992161398638747932:84992000/pu/img/RaPj9jeXVmuuJOK2.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1765929404884992000/pu/img/RaPj9jeXVmuuJOK2.jpg",
+      "id": "xrank:TG1W:1616063821675917312",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1616063821675917312/pu/img/siveon3Pq4Xf6sEP.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9338,8 +9409,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_aka_labo/status/1992161398638747932",
-      "handle": "ura_aka_labo",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 12,
       "rights_status": "external-public-source",
       "active": true,
@@ -9366,8 +9437,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TGAV2:status:1833727278993621236:95524096/pu/img/QJhMa5bcHNBLj5G-.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1833083812395524096/pu/img/QJhMa5bcHNBLj5G-.jpg",
+      "id": "xrank:TGAV2:status:1961436366719652173:41620227/pu/img/smH8UWOZ6BQbqKHS.jpg",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1960712996541620227/pu/img/smH8UWOZ6BQbqKHS.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TGAV2",
@@ -9379,7 +9450,7 @@
         "mid"
       ],
       "intensity": 3.4,
-      "page_url": "https://x.com/r18movies2021/status/1833727278993621236",
+      "page_url": "https://x.com/r18movies2021/status/1961436366719652173",
       "handle": "r18movies2021",
       "rank": 30,
       "rights_status": "external-public-source",
@@ -9422,8 +9493,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1348277415458590720:19325185/pu/img/TxIILTtA7-NwLwc0.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1348247179119325185/pu/img/TxIILTtA7-NwLwc0.jpg",
+      "id": "xrank:TG1W:1629254016109772800",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1629254016109772800/pu/img/pACUuQl1Zb13ATXc.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9435,8 +9506,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1348277415458590720",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 13,
       "rights_status": "external-public-source",
       "active": true,
@@ -9463,8 +9534,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1408968324843675651:75590207491/img/gofqhJDBosj2Jhiu.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1408773375590207491/img/gofqhJDBosj2Jhiu.jpg",
+      "id": "xrank:TG1W:1592499759562260480",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1592499759562260480/pu/img/B-vEB-IMjSwqtp9g.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9476,8 +9547,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1408968324843675651",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 14,
       "rights_status": "external-public-source",
       "active": true,
@@ -9504,8 +9575,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1467358069147545600:93322350595/img/-lDHRLUwb8-jEZAH.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1467046093322350595/img/-lDHRLUwb8-jEZAH.jpg",
+      "id": "xrank:TG1W:httpspbstwimgcommediaFmChV9yaMAEgirFpng",
+      "image_url": "https://pbs.twimg.com/media/FmChV9yaMAEgirF.png",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9517,8 +9588,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1467358069147545600",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 15,
       "rights_status": "external-public-source",
       "active": true,
@@ -9545,8 +9616,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1830799153330561417:88775759872/img/UqdfY_rq_EafyY7y.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1751736388775759872/img/UqdfY_rq_EafyY7y.jpg",
+      "id": "xrank:TG1W:1389099482025922562",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1389099482025922562/pu/img/mVHuPOtmN9g_QZf9.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9558,8 +9629,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_aka_labo/status/1830799153330561417",
-      "handle": "ura_aka_labo",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 16,
       "rights_status": "external-public-source",
       "active": true,
@@ -9586,8 +9657,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1804794268286062873:53847558/pu/img/e4OaLgdJW2jB71kZ.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1801595255453847558/pu/img/e4OaLgdJW2jB71kZ.jpg",
+      "id": "xrank:TG1W:1409485776530771973",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1409485776530771973/pu/img/g9hrffbQoP8LIAdQ.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9599,8 +9670,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_aka_labo/status/1804794268286062873",
-      "handle": "ura_aka_labo",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 17,
       "rights_status": "external-public-source",
       "active": true,
@@ -9627,8 +9698,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1435075353152610309:04958316545/img/5aR9wyivfl5jAOat.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1434851904958316545/img/5aR9wyivfl5jAOat.jpg",
+      "id": "xrank:TG1W:httpspbstwimgcommediaFddNNsaMAACDyjpg",
+      "image_url": "https://pbs.twimg.com/media/Fd-dNNsaMAA_CDy.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9640,8 +9711,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1435075353152610309",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 18,
       "rights_status": "external-public-source",
       "active": true,
@@ -9668,8 +9739,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1976938486776447362:01524039681/img/BZRQi-k8wy63iZes.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1974429601524039681/img/BZRQi-k8wy63iZes.jpg",
+      "id": "xrank:TG1W:1555761454996807680",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1555761454996807680/pu/img/JXhNJYVHGrM1YKtP.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9681,8 +9752,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_aka_labo/status/1976938486776447362",
-      "handle": "ura_aka_labo",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 19,
       "rights_status": "external-public-source",
       "active": true,
@@ -9709,8 +9780,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1448861191837790223:68833460226/img/lZOfBMdyCZJihwtU.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1446764868833460226/img/lZOfBMdyCZJihwtU.jpg",
+      "id": "xrank:TG1W:1496947318397931543",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1496947318397931543/pu/img/AKRBVrnGQICj3Xwe.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9722,8 +9793,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1448861191837790223",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 20,
       "rights_status": "external-public-source",
       "active": true,
@@ -9750,8 +9821,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1634041390001946624:66555017217/img/7JV9LfvhBA2nUfKb.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1627195566555017217/img/7JV9LfvhBA2nUfKb.jpg",
+      "id": "xrank:TG1W:1630260839902253056",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1630260839902253056/pu/img/Qkppfgll2shF4qKu.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9763,8 +9834,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1634041390001946624",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 21,
       "rights_status": "external-public-source",
       "active": true,
@@ -9791,8 +9862,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1681166908366700544:36592863235/img/IZJPsAw8Hiqu58Ba.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1678781536592863235/img/IZJPsAw8Hiqu58Ba.jpg",
+      "id": "xrank:TG1W:1598623733690007553",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1598623733690007553/pu/img/rP0fQ6j3Bx-rlSag.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9804,8 +9875,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1681166908366700544",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 22,
       "rights_status": "external-public-source",
       "active": true,
@@ -9832,8 +9903,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1958456808345043128:36824309760/img/1HpS0qPLv80VgL1K.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1957026036824309760/img/1HpS0qPLv80VgL1K.jpg",
+      "id": "xrank:TG1W:1486825140318920704",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1486825140318920704/pu/img/sW_FNSGtV0l4UHcD.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9845,8 +9916,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_aka_labo/status/1958456808345043128",
-      "handle": "ura_aka_labo",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 23,
       "rights_status": "external-public-source",
       "active": true,
@@ -9873,8 +9944,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1352934102656114689:97492993/pu/img/4Ye3Q3FH0ifLoHLf.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1352827033697492993/pu/img/4Ye3Q3FH0ifLoHLf.jpg",
+      "id": "xrank:TG1W:1649279306089234432",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1649279306089234432/pu/img/Fp369RJk8LdxWClv.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9886,8 +9957,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1352934102656114689",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 24,
       "rights_status": "external-public-source",
       "active": true,
@@ -9914,8 +9985,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1375689040566050817:12771338/pu/img/191fs1pyyazhrDW1.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1375665209612771338/pu/img/191fs1pyyazhrDW1.jpg",
+      "id": "xrank:TG1W:1613443768107270144",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1613443768107270144/pu/img/6cfp1P1rUbrX4ziU.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9927,8 +9998,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1375689040566050817",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 25,
       "rights_status": "external-public-source",
       "active": true,
@@ -9955,8 +10026,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1367792008492769280:61086210/pu/img/2X39Iwm3kwC_Af8P.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1367587743061086210/pu/img/2X39Iwm3kwC_Af8P.jpg",
+      "id": "xrank:TG1W:1505596528500506624",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1505596528500506624/pu/img/UBy_tvQQqdbi2McW.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -9968,8 +10039,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1367792008492769280",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 26,
       "rights_status": "external-public-source",
       "active": true,
@@ -9996,8 +10067,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1428899660270288896:44051349504/img/Z-IiM3q9OqRGsYRZ.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1419982844051349504/img/Z-IiM3q9OqRGsYRZ.jpg",
+      "id": "xrank:TG1W:1640323756626427906",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1640323756626427906/pu/img/IcZ93B638B4FaKed.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10009,8 +10080,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1428899660270288896",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 27,
       "rights_status": "external-public-source",
       "active": true,
@@ -10037,8 +10108,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1369090563794890752:49214466/pu/img/RIBWwjzYFxz0nsF2.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1368914278049214466/pu/img/RIBWwjzYFxz0nsF2.jpg",
+      "id": "xrank:TG1W:1556165196510789632",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1556165196510789632/pu/img/XuYluHuX6O9etkd_.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10050,8 +10121,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1369090563794890752",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 28,
       "rights_status": "external-public-source",
       "active": true,
@@ -10078,8 +10149,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1767491451393617931:03578732544/img/zItAoME2An_ElJOu.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1765680603578732544/img/zItAoME2An_ElJOu.jpg",
+      "id": "xrank:TG1W:1644545304119898112",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1644545304119898112/pu/img/1Y1V_rIgKTXny2UG.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10091,8 +10162,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_aka_labo/status/1767491451393617931",
-      "handle": "ura_aka_labo",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 29,
       "rights_status": "external-public-source",
       "active": true,
@@ -10119,8 +10190,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1435090452370309124:32120453126/img/vHfmdJCvk1w-Nte2.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1430871332120453126/img/vHfmdJCvk1w-Nte2.jpg",
+      "id": "xrank:TG1W:1640570147294568448",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1640570147294568448/pu/img/JupewiodiW7pKUvB.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10132,8 +10203,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1435090452370309124",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 30,
       "rights_status": "external-public-source",
       "active": true,
@@ -10160,8 +10231,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1353205890065833985:12348928/pu/img/Q-NyIfRBu8OOc856.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1353193581012348928/pu/img/Q-NyIfRBu8OOc856.jpg",
+      "id": "xrank:TG1W:1600122631453540353",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1600122631453540353/pu/img/ZAYwEJKrz_FcOZgK.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10173,8 +10244,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1353205890065833985",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 31,
       "rights_status": "external-public-source",
       "active": true,
@@ -10201,8 +10272,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1469985384213925891:82855319552/img/caik7nzNLTD9bTBF.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1469536382855319552/img/caik7nzNLTD9bTBF.jpg",
+      "id": "xrank:TG1W:1532920681213865984",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1532920681213865984/pu/img/oLLiJ3n5GIpD4gsG.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10214,8 +10285,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1469985384213925891",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 32,
       "rights_status": "external-public-source",
       "active": true,
@@ -10242,8 +10313,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1772209641768022045:41902768128/img/RPb9n9i25NcJh9u_.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1771151241902768128/img/RPb9n9i25NcJh9u_.jpg",
+      "id": "xrank:TG1W:1608384827962839040",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1608384827962839040/pu/img/oqr6iJ3kpHtOuI_e.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10255,8 +10326,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_aka_labo/status/1772209641768022045",
-      "handle": "ura_aka_labo",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 33,
       "rights_status": "external-public-source",
       "active": true,
@@ -10283,8 +10354,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1439952493140537345:78266230784/img/Q0B9OA7VG0zBTcXR.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1439566578266230784/img/Q0B9OA7VG0zBTcXR.jpg",
+      "id": "xrank:TG1W:1636614105942626304",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1636614105942626304/pu/img/Go07QWQIpT9ru2Em.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10296,8 +10367,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1439952493140537345",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 34,
       "rights_status": "external-public-source",
       "active": true,
@@ -10324,8 +10395,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1998423415917867335:27149825/pu/img/XVU4hq5gwkDvZQPZ.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1501825649027149825/pu/img/XVU4hq5gwkDvZQPZ.jpg",
+      "id": "xrank:TG1W:1624254075624906753",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1624254075624906753/pu/img/T3rT86Ld5MeqM9en.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10337,8 +10408,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_aka_labo/status/1998423415917867335",
-      "handle": "ura_aka_labo",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 35,
       "rights_status": "external-public-source",
       "active": true,
@@ -10365,8 +10436,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1362371286987538432:13916418/pu/img/BDcxb4A9SH9dZm2Z.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1362326450313916418/pu/img/BDcxb4A9SH9dZm2Z.jpg",
+      "id": "xrank:TG1W:1477483250247696384",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1477483250247696384/pu/img/pt_iUz_Mj6DDtcmk.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10378,8 +10449,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1362371286987538432",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 36,
       "rights_status": "external-public-source",
       "active": true,
@@ -10406,8 +10477,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1427827598068011012:29986007050/img/too6dYl_LJ5Kpkb3.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1427600929986007050/img/too6dYl_LJ5Kpkb3.jpg",
+      "id": "xrank:TG1W:1522242488534466561",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1522242488534466561/pu/img/7zGffnipRJsCjaFQ.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10419,8 +10490,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1427827598068011012",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 37,
       "rights_status": "external-public-source",
       "active": true,
@@ -10447,8 +10518,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1623124451733950468:15697932294/img/Pb1b-zKDEQwucjT0.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1505738415697932294/img/Pb1b-zKDEQwucjT0.jpg",
+      "id": "xrank:TG1W:1472126773098086400",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1472126773098086400/pu/img/KKb46FhHjEZWM37G.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10460,8 +10531,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1623124451733950468",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 38,
       "rights_status": "external-public-source",
       "active": true,
@@ -10488,8 +10559,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1471314138664259584:32604235779/img/w03mOvRnNOoLyeX8.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1426806532604235779/img/w03mOvRnNOoLyeX8.jpg",
+      "id": "xrank:TG1W:1636012460154159104",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1636012460154159104/img/sDyrWMr-iAb-H30u.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10501,8 +10572,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1471314138664259584",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 39,
       "rights_status": "external-public-source",
       "active": true,
@@ -10529,8 +10600,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1559874259971096576:23147046912/img/NMbfU24uVtigCYJJ.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1554563123147046912/img/NMbfU24uVtigCYJJ.jpg",
+      "id": "xrank:TG1W:1504442446591107076",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1504442446591107076/pu/img/YaZ2ougwT4SSbu8m.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10542,8 +10613,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1559874259971096576",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 40,
       "rights_status": "external-public-source",
       "active": true,
@@ -10570,8 +10641,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1392328680165285894:40061054981/img/ZhsnU9HUpGFbf2tm.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1392104440061054981/img/ZhsnU9HUpGFbf2tm.jpg",
+      "id": "xrank:TG1W:1604626686326161408",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1604626686326161408/pu/img/y3R1JYS2nzB3t6zT.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10583,8 +10654,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1392328680165285894",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 41,
       "rights_status": "external-public-source",
       "active": true,
@@ -10611,8 +10682,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1549363434411761664:51865458690/img/zaaAJADtJK2HKP44.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1526189551865458690/img/zaaAJADtJK2HKP44.jpg",
+      "id": "xrank:TG1W:1461645479763415043",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1461645479763415043/pu/img/heHcF9u5rvSwtivz.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10624,8 +10695,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1549363434411761664",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 42,
       "rights_status": "external-public-source",
       "active": true,
@@ -10652,8 +10723,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1339904494704992259:23429889/pu/img/y5i7G7ebEujbBJqo.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1339683778923429889/pu/img/y5i7G7ebEujbBJqo.jpg",
+      "id": "xrank:TG1W:httpspbstwimgcommediaFjstodjVUAABDxijpg",
+      "image_url": "https://pbs.twimg.com/media/FjstodjVUAABDxi.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10665,8 +10736,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1339904494704992259",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 43,
       "rights_status": "external-public-source",
       "active": true,
@@ -10693,8 +10764,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1378271057258323971:54983937/pu/img/XXmxDRcvum9AOLGE.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1378202462754983937/pu/img/XXmxDRcvum9AOLGE.jpg",
+      "id": "xrank:TG1W:1635070933055713283",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1635070933055713283/pu/img/TynTbV1EWIqKyhlX.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10706,8 +10777,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1378271057258323971",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 44,
       "rights_status": "external-public-source",
       "active": true,
@@ -10734,8 +10805,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1383676795858210817:96943618/pu/img/4VWxTnEkCC6ZXKuv.jpg",
-      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1383606971496943618/pu/img/4VWxTnEkCC6ZXKuv.jpg",
+      "id": "xrank:TG1W:1546178404986556416",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1546178404986556416/pu/img/lHsiMMblSgE5gdYe.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10747,8 +10818,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1383676795858210817",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 45,
       "rights_status": "external-public-source",
       "active": true,
@@ -10775,8 +10846,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:2108546489547173898:96361701377/img/teRD79glw2zl5QVT.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2108546296361701377/img/teRD79glw2zl5QVT.jpg",
+      "id": "xrank:TG1W:1606567897555693569",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1606567897555693569/img/J8PcyD3V0aiyxvod.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10788,8 +10859,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/shinosuke_bee/status/2108546489547173898",
-      "handle": "shinosuke_bee",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 46,
       "rights_status": "external-public-source",
       "active": true,
@@ -10816,8 +10887,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1539080666356142082:69610915841/img/1cp9ZLm3gpyBQ_HK.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1538114369610915841/img/1cp9ZLm3gpyBQ_HK.jpg",
+      "id": "xrank:TG1W:1505594908077268995",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1505594908077268995/pu/img/tBoZjGojQQI66UlP.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10829,8 +10900,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1539080666356142082",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 47,
       "rights_status": "external-public-source",
       "active": true,
@@ -10857,8 +10928,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1453315548700368906:80748423168/img/ZbacKAfcbcayf9kb.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1449644580748423168/img/ZbacKAfcbcayf9kb.jpg",
+      "id": "xrank:TG1W:1646418746993696769",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1646418746993696769/pu/img/r8nVDrn7jUHJs-DN.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10870,8 +10941,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1453315548700368906",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 48,
       "rights_status": "external-public-source",
       "active": true,
@@ -10898,8 +10969,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1498312032554151936:95476459520/img/5_qYg-v-xKrblwWZ.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1497783395476459520/img/5_qYg-v-xKrblwWZ.jpg",
+      "id": "xrank:TG1W:1543533308419661824",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1543533308419661824/pu/img/uW_T8wRrh7yOISBA.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10911,8 +10982,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1498312032554151936",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 49,
       "rights_status": "external-public-source",
       "active": true,
@@ -10939,8 +11010,8 @@
       "source_snapshot_recovered": false
     },
     {
-      "id": "xrank:TG1W:status:1481491194500710401:70892677123/img/VzleYEb4kYmgsZfv.jpg",
-      "image_url": "https://pbs.twimg.com/amplify_video_thumb/1481242970892677123/img/VzleYEb4kYmgsZfv.jpg",
+      "id": "xrank:TG1W:1566692496771403776",
+      "image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1566692496771403776/pu/img/WqTiqQlvHMan1S6_.jpg",
       "thumb_url": null,
       "title": "",
       "source": "TG1W",
@@ -10952,8 +11023,8 @@
         "mid"
       ],
       "intensity": 2.4,
-      "page_url": "https://x.com/ura_video_/status/1481491194500710401",
-      "handle": "ura_video_",
+      "page_url": "https://x.com/sljafdosuahb01",
+      "handle": "sljafdosuahb01",
       "rank": 50,
       "rights_status": "external-public-source",
       "active": true,
@@ -10981,7 +11052,7 @@
     }
   ],
   "failures": [
-    "TGUra: HTTP 403 for https://twiigle.com/hot.html?_velvet=1797455176960-0.6939996171182359: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta"
+    "TGUra: HTTP 403 for https://twiigle.com/hot.html?_velvet=1797472054683-0.6567649573283143: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta"
   ],
   "diagnostics": {
     "quarantine": {
